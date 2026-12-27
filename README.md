@@ -174,3 +174,9 @@ npm run start
 ## 📄 License
 
 This project is open-source under the MIT License.
+
+---
+
+## 🤝 Contributions
+
+Suggestions, bug reports, and improvements are welcome!
